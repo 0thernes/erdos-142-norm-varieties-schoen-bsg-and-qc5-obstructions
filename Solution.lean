@@ -1,6 +1,6 @@
 /-
   Solution.lean
-  Palomar Comparator Solution for 0TH-2026-091.
+  Palomar Comparator Solution for 0TH-2026-092.
   Matches every single theorem signature in `Challenge.lean` token-for-token with ZERO `sorry`,
   ZERO `admit`, ZERO `native_decide`, and ZERO custom axioms.
 

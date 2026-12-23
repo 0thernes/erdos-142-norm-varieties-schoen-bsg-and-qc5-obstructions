@@ -1,7 +1,7 @@
 /-
   NormVarieties/SkewedAndOffDiagonal.lean
 
-  Pillar 4 of 0TH-2026-091:
+  Pillar 4 of 0TH-2026-092:
   Skewed Complexity-2 Patterns {0, 1, 2, 4} (Blindspot B18) & Off-Diagonal / Asymmetric
   4-AP Obstructions and Generalized von Neumann U³-Control (Blindspot B04) — Zero Mathlib.
 

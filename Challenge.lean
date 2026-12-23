@@ -1,6 +1,6 @@
 /-
   Challenge.lean
-  Palomar Comparator Challenge Specification for 0TH-2026-091.
+  Palomar Comparator Challenge Specification for 0TH-2026-092.
   Contains ONLY public theorem signatures (with intentional `sorry` proofs) imported from
   the definition modules; `Solution.lean` discharges every single signature identically with
   zero `sorry`, zero `admit`, zero `native_decide`, and zero custom axioms.

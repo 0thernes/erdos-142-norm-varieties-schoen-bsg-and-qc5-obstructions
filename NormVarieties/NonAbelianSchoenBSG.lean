@@ -1,7 +1,7 @@
 /-
   NormVarieties/NonAbelianSchoenBSG.lean
 
-  Pillar 2 of 0TH-2026-091:
+  Pillar 2 of 0TH-2026-092:
   Sharp Non-Abelian Schoen (2015) K⁴ Balog–Szemerédi–Gowers Theorem &
   Non-Abelian Shao (2018) Almost-All BSG Theorem — Zero Mathlib, Pure Kernel.
 

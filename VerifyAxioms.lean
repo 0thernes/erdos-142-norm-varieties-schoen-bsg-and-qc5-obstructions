@@ -1,6 +1,6 @@
 /-
   VerifyAxioms.lean
-  Complete Axiom Audit for 0TH-2026-091.
+  Complete Axiom Audit for 0TH-2026-092.
   Every single exported theorem across all 4 pillars, Solution.lean, Non-Vacuity witnesses,
   and Adversarial Negative Controls MUST use strictly standard axioms
   ⊆ {propext, Classical.choice, Quot.sound} — ZERO sorryAx, ZERO Lean.ofReduceBool,

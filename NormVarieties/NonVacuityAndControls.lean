@@ -1,7 +1,7 @@
 /-
   NormVarieties/NonVacuityAndControls.lean
 
-  Non-Vacuity Witness Lemmas & Adversarial Negative Controls for All 4 Pillars of 0TH-2026-091.
+  Non-Vacuity Witness Lemmas & Adversarial Negative Controls for All 4 Pillars of 0TH-2026-092.
   Every hypothesis bundle is constructively realized by a concrete finite witness, and every
   essential hypothesis is shown strictly necessary by a formal counterexample.
 

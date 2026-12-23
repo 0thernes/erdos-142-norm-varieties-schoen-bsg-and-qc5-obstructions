@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Independent AST-Audited Zero-Float Exact-Integer Verification Oracle for 0TH-2026-091:
+Independent AST-Audited Zero-Float Exact-Integer Verification Oracle for 0TH-2026-092:
   erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions
 
 Verifies:
@@ -464,7 +464,7 @@ def run_tamper_test() -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Independent exact-integer oracle for 0TH-2026-091.")
+    parser = argparse.ArgumentParser(description="Independent exact-integer oracle for 0TH-2026-092.")
     parser.add_argument("--tamper-test", action="store_true", help="Also run live Lean kernel tamper rejection test.")
     args = parser.parse_args()
     audit_self_ast()

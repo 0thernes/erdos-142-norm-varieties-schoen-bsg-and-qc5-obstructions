@@ -1,7 +1,7 @@
 /-
   NormVarieties/RuzsaQC5AndPolyBehrend.lean
 
-  Pillar 3 of 0TH-2026-091:
+  Pillar 3 of 0TH-2026-092:
   Ruzsa (2005, Invent. Math.) QC₅-Free Behrend Spheres, Universal All-Degree PC_{2d+1}
   Polynomial-Curve Sphere Obstructions, and Quadratic-Pullback 5-AP Barriers — Zero Mathlib.
 
