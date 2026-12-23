@@ -1,0 +1,26 @@
+{
+  "title": "Anisotropic Norm-Form Varieties (Green's Problem #13 alpha^6 & Permanent U^3-Decay), Sharp Non-Abelian Schoen K^4-BSG, Ruzsa QC_5 All-Degree Behrend Spheres, and Skewed/Off-Diagonal 4-AP Obstructions",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Machine-checked zero-Mathlib Lean 4.36.0 formalization and AMS-LaTeX monograph spanning four structural fronts adjacent to Erdos Problem #142: (1) deterministic anisotropic cubic-norm hyperbolic varieties achieving alpha^6 4-AP density for Green's Open Problem #13 simultaneously across all 4-point linear patterns {0, s1, s2, s3} with exponential U^2-uniformity, plus k=5 quartic-norm anisotropy and exact all-prime permanent U^3-decay count 5p^3 - 6p^2 + 3p - 1; (2) sharp non-abelian Schoen K^4 Balog-Szemeredi-Gowers and Shao almost-all BSG theorems valid in every finite group (with exact non-abelian energy dominance E_x <= E_R = E_L and strict separation 44 < 48 on S_3); (3) all-degree PC_{2d+1} Behrend-sphere polynomial-curve obstructions, Ruzsa's (2005) QC_5-free Behrend interval theorem, and quadratic-pullback 5-AP barriers; and (4) unique prime collapse of {0,1,2,4} at p=5, pure-kernel exact extremal separations r_{0,1,2,4}(Z/11Z)=4 < 6=r_4(Z/11Z) and r_{0,1,2,4}(Z/17Z)=7 < 8=r_4(Z/17Z), universal skewed {0,a,b,c} Generalized von Neumann U^3-control, and constant-density off-diagonal 4-AP counterexamples on (Z/6Z)^n and F_p^n. Erdos Problem #142 itself remains OPEN. Not peer reviewed.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "keywords": [
+    "Erdos Problem 142",
+    "Green Open Problem 13",
+    "Gowers Uniformity Norms",
+    "Balog-Szemeredi-Gowers Theorem",
+    "Ruzsa QC5 Behrend Sphere",
+    "Skewed Arithmetic Progressions",
+    "Lean 4 Formalization",
+    "Additive Combinatorics"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "notes": "Not peer reviewed. AI assistance (Lean 4 proof engineering and LaTeX typesetting) transparently disclosed; every proof is independently checked by the Lean 4.36.0 kernel, leanchecker --fresh, and an AST-audited zero-float Python oracle."
+}

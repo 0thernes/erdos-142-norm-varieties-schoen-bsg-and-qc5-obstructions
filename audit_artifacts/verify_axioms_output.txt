@@ -1,0 +1,122 @@
+'NormVarieties.NormFormVarieties.exists_rootless_cubic_all_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NormFormVarieties.cubicNormInt_anisotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NormFormVarieties.variety4_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NormFormVarieties.variety4_u2_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NormFormVarieties.variety4_all_4patterns_forces_du_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NormFormVarieties.variety4_all_4patterns_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NormFormVarieties.green_problem_13_deterministic_alpha6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NormFormVarieties.direct_product_alpha6_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NormFormVarieties.quarticNormInt_anisotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NormFormVarieties.quarticNorm_anisotropic_p5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NormFormVarieties.variety5_fiveAP_forces_du_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NormFormVarieties.trilinear_permanent_u3_count_all_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NormFormVarieties.countPermCofactorsZero_p5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NormFormVarieties.all_k_norm_variety_forces_du_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonAbelianSchoenBSG.mulEnergy_left_eq_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NonAbelianSchoenBSG.mulEnergy_prod_le_quot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.NonAbelianSchoenBSG.shao_almost_all_bsg_nonabelian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonAbelianSchoenBSG.schoen_sharp_k4_bsg_nonabelian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonAbelianSchoenBSG.schoen_sharp_k4_bsg_of_prod_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonAbelianSchoenBSG.groupS3_nonabelian' depends on axioms: [propext, Quot.sound]
+'NormVarieties.NonAbelianSchoenBSG.witnessSetS3_card_and_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.RuzsaQC5AndPolyBehrend.finDiff_pow_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.RuzsaQC5AndPolyBehrend.behrend_sphere_pc_2d1_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.RuzsaQC5AndPolyBehrend.behrend_sphere_qc5_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.RuzsaQC5AndPolyBehrend.ruzsa_qc5_free_interval_behrend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.RuzsaQC5AndPolyBehrend.quadratic_pullback_fiveAP_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.RuzsaQC5AndPolyBehrend.ruzsa_sphere_m3_d2_witness' depends on axioms: [propext, Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.skewed_0124_unique_collapse_prime5' depends on axioms: [propext, Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.r_skew_z11_eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.r_4ap_z11_eq_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.r_skew_z17_eq_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.r_4ap_z17_eq_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.composite_cyclic_extremals_z8_to_z12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.skewed_4term_gvn_all_patterns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.skewed_0124_gvn_coprime6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.offdiag_z6n_half_density_zero_4ap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.SkewedAndOffDiagonal.offdiag_fpn_const_density_zero_4ap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.nonvacuity_pillar1_green13_p5_m4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.nonvacuity_pillar1_skewed0124_p7_m2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.nonvacuity_pillar2_schoen_bsg_S3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.nonvacuity_pillar3_ruzsa_d2_m3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.nonvacuity_pillar4_strict_separations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.adversarial_reducible_cubic_isotropic' does not depend on any axioms
+'NormVarieties.NonVacuityAndControls.adversarial_nonabelian_energy_strict_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.adversarial_degenerate_quadratic_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NormVarieties.NonVacuityAndControls.adversarial_skewed0124_p5_collapses_p7_separates' depends on axioms: [propext,
+ Quot.sound]
+'Challenge.ch_exists_rootless_cubic_all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_cubicNormInt_anisotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_green_problem_13_deterministic_alpha6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_variety4_all_4patterns_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_quarticNormInt_anisotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_trilinear_permanent_u3_count_all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_mulEnergy_prod_le_quot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_shao_almost_all_bsg_nonabelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_schoen_sharp_k4_bsg_nonabelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_schoen_sharp_k4_bsg_of_prod_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_behrend_sphere_pc_2d1_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_ruzsa_qc5_free_interval_behrend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_quadratic_pullback_fiveAP_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_skewed_0124_unique_collapse_prime5' depends on axioms: [propext, Quot.sound]
+'Challenge.ch_r_skew_z11_eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_r_4ap_z11_eq_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_r_skew_z17_eq_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_r_4ap_z17_eq_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_skewed_0124_gvn_coprime6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_offdiag_z6n_half_density_zero_4ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenge.ch_offdiag_fpn_const_density_zero_4ap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or monograph, please cite it as below."
+type: software
+title: "Anisotropic Norm-Form Varieties, Sharp Non-Abelian Schoen K⁴-BSG, Ruzsa QC₅ All-Degree Behrend Spheres, and Skewed/Off-Diagonal 4-AP Obstructions"
+version: 1.0.0
+date-released: "2026-12-23"
+authors:
+  - family-names: Donahue
+    given-names: Alexander Stephen
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+    email: "0_0@0thernes.art"
+repository-code: "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions"
+url: "https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions"
+license: Apache-2.0
+keywords:
+  - additive-combinatorics
+  - erdos-142
+  - green-problem-13
+  - balog-szemeredi-gowers
+  - behrend-spheres
+  - lean4

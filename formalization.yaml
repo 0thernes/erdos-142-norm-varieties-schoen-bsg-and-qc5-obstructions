@@ -1,0 +1,37 @@
+id: 0TH-2026-091
+title: >-
+  Anisotropic Norm-Form Varieties (Green's Problem #13 α⁶ & Higher-Order Permanent U³-Decay),
+  Sharp Non-Abelian Schoen K⁴-BSG, Ruzsa QC₅ All-Degree Behrend Spheres, and Skewed/Off-Diagonal
+  4-AP Obstructions in Zero-Mathlib Lean 4
+version: 1.0.0
+date: "2026-12-23"
+authors:
+  - name: Alexander Stephen Donahue
+    orcid: 0009-0006-8168-9648
+    affiliation: Independent Researcher, Spokane, WA, USA
+    email: 0_0@0thernes.art
+repository: https://github.com/0thernes/erdos-142-norm-varieties-schoen-bsg-and-qc5-obstructions
+license:
+  code: Apache-2.0
+  manuscript: CC-BY-4.0
+lean:
+  toolchain: leanprover/lean4:v4.36.0
+  mathlib: false
+  autoImplicit: false
+  warningAsError: true
+  permitted_axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count_in_proofs: 0
+  native_decide_count: 0
+palomar:
+  challenge: Challenge.lean
+  solution: Solution.lean
+  comparator_config: comparator.json
+  axiom_audit: VerifyAxioms.lean
+epistemic_boundaries:
+  peer_reviewed: false
+  erdos_142_status: OPEN
+  mega_atlas_grand_problems_retired: "0 / 2,000"
+  ai_assistance_disclosed: true

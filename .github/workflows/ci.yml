@@ -1,0 +1,36 @@
+name: Verify Lean 4 & Exact-Integer Oracle
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan & pinned Lean 4.36.0 toolchain
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" show
+
+      - name: Build zero-Mathlib Lean 4 library & Solution
+        run: lake build NormVarieties Solution
+
+      - name: Audit axioms (VerifyAxioms.lean) and check zero drift
+        run: |
+          lake env lean VerifyAxioms.lean > /tmp/ci_verify_axioms.txt
+          cat /tmp/ci_verify_axioms.txt
+          diff -u --strip-trailing-cr audit_artifacts/verify_axioms_output.txt /tmp/ci_verify_axioms.txt
+
+      - name: Independent kernel replay via leanchecker --fresh
+        run: |
+          lake env leanchecker --fresh Solution
+          lake env leanchecker --fresh NormVarieties
+
+      - name: Run AST-audited zero-float Python oracle + live Lean tamper test
+        run: python3 scripts/verify_norm_varieties.py --tamper-test

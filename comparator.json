@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorems": [
+    "Challenge.ch_exists_rootless_cubic_all_primes",
+    "Challenge.ch_cubicNormInt_anisotropic",
+    "Challenge.ch_green_problem_13_deterministic_alpha6",
+    "Challenge.ch_variety4_all_4patterns_count_bound",
+    "Challenge.ch_quarticNormInt_anisotropic",
+    "Challenge.ch_trilinear_permanent_u3_count_all_primes",
+    "Challenge.ch_mulEnergy_prod_le_quot",
+    "Challenge.ch_shao_almost_all_bsg_nonabelian",
+    "Challenge.ch_schoen_sharp_k4_bsg_nonabelian",
+    "Challenge.ch_schoen_sharp_k4_bsg_of_prod_energy",
+    "Challenge.ch_behrend_sphere_pc_2d1_free",
+    "Challenge.ch_ruzsa_qc5_free_interval_behrend",
+    "Challenge.ch_quadratic_pullback_fiveAP_obstruction",
+    "Challenge.ch_skewed_0124_unique_collapse_prime5",
+    "Challenge.ch_r_skew_z11_eq_4",
+    "Challenge.ch_r_4ap_z11_eq_6",
+    "Challenge.ch_r_skew_z17_eq_7",
+    "Challenge.ch_r_4ap_z17_eq_8",
+    "Challenge.ch_skewed_0124_gvn_coprime6",
+    "Challenge.ch_offdiag_z6n_half_density_zero_4ap",
+    "Challenge.ch_offdiag_fpn_const_density_zero_4ap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
